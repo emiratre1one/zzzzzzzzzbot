@@ -26,7 +26,7 @@ def send_welcome(message):
     
 @bot.message_handler(commands=['info'])
 def send_welcome(message):
-    bot.reply_to(message, "В процессе....")    
+    bot.reply_to(message, "https://barbershopmachete.webnode.ru/")    
 
 
 @bot.message_handler(func=lambda message: True)
